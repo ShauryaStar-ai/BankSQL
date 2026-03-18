@@ -1,0 +1,10 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/01-initial.sql
+  - include:
+      file: db/changelog/02-editAccounts.sql
+  - include:
+      file: db/changelog/03-CreatUser.sql
+  - include:
+      file: db/changelog/04-AddFKToAccounts.sql
+
